@@ -164,7 +164,7 @@
 * CSS libraries animate.css, font awesome, ionic, hover.css, normalize.css,  
 * Bootstrap is a CSS framework that is used fairly widespread for the fact that Bootstrap is mobile first in design which allows for really clean resizing and mobile-friendly UI
 * Material-UI uses JSS which is basically CSS written in javascript. It was also created with React in mind.
-* Normalize.css and ResetCSS
+* Normalize.css and ResetCSS are both used to make CSS for each browser look the same for an application. reset removes all the browser built in css and normalize removes most but keeps some defaults
 * ## Tools and Frameworks
 * ### Server
 * Node
