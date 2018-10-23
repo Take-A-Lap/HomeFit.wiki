@@ -22,7 +22,8 @@ This is a keyword that refers to the current object being worked on. To determin
 * Short-circuiting
 * Switch / case
 * Ternary operator
-* Variables in for loops
+* Variables in for loops:
+Variables in for loops must be declared with var or let as they have to be changeable to iterate through a collection. Variables declared within a for-loop are scoped to that loop and cannot be accessed again, once the loop ends. However, loops can access variables declared outside of their scope and those variables can still be accessed after the loop finishes.
 * Recursion call stacks
 * Namespacing
 * ES6
