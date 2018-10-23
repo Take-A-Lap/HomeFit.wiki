@@ -61,11 +61,9 @@
 * Database transactions
  A unit of work performed within a database management system
 * Migrations
-  Data migration is the process of making a copy of data and moving it from one device or system to another, preferably without disrupting or disabling active
- business processing. After data is transferred, processing uses the new device or 
- system.
+  Data migration is the process of making a copy of data and moving it from one device or system to another, preferably without disrupting or disabling active business processing. After data is transferred, processing uses the new device or system.
 * ORMs
-  Rather than be oriented in tables with schema formatting, data can be related as objects with similar properties.  
+  Rather than being oriented in tables with schema formatting, data can be related to objects with similar properties.  
  MongoDB is an effective ORM
 * SQL databases
   SQL (Structured Query Language) is a standardized programming language used for managing relational databases and 
@@ -73,13 +71,9 @@
 
 *** Popular SQL databases and their differences**
 * PostgreSQL
-  PostgreSQL uses tables, constraints, triggers, roles, stored procedures and views as the core components that you work 
- with. A table consists of rows, and each row contains a same set of columns. PostgreSQL uses primary keys to uniquely 
- identify each row (a.k.a. record) in a table, and foreign keys to assure the referential integrity between two related 
- tables.
-* mySQL
-  MySQL is an open-source relational database management system (RDBMS). Just like PostgreSQL, and all other relational 
- databases for that matter, MySQL uses tables as a core component and has more-less the same feature set as PostgreSQL.
+  PostgreSQL uses tables, constraints, triggers, roles, stored procedures and views as the core components that you work with. A table consists of rows, and each row contains a same set of columns. PostgreSQL uses primary keys to uniquely identify each row (a.k.a. record) in a table, and foreign keys to assure the referential integrity between two related tables.
+* MySQL
+  MySQL is an open-source relational database management system (RDBMS). Just like PostgreSQL, and all other relational databases for that matter, MySQL uses tables as a core component and has more-less the same feature set as PostgreSQL.
 * Oracle
   The best performing DBMS.
   Oracle’s revolutionary cloud database is self-driving, self-securing, self-repairing, and designed to eliminate error- 
@@ -162,8 +156,8 @@
 * accessibility is often referring to either the interface options that allow those who may not be able to interface with the application normally ie a text-speech reader for those who have impaired vision
 * ### CSS
 * what does "cascading" mean? cascading means that styles can fall or cascade from one style sheet to another, allowing multiple sheets to be used on the same HTML document
-* how do you organize your stylesheets, and why? ideally, you want to organize it for the best readability. Generally organized from top to bottom. Frameworks are also really handy for providing a well understood structure.
-* selectors
+* how do you organize your stylesheets, and why? ideally, you want to organize it for the best readability. Generally organized from top to bottom. Frameworks are also really handy for providing a well-understood structure.
+* selectors define the elements to apply the CSS rules to.
 * native JS selectors
 * jQuery selectors
 * computing specificity
