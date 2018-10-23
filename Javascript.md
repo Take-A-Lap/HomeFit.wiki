@@ -9,10 +9,12 @@ Loops are functions that iterate through collections.
 Hoisting is when variables or functions are raised to the top of their lexical scopes. Variables are hoisted without their assignments, meaning they will be undefined. Functions expressions are treated the same way as they are variables assigned to functions. However, function declarations are hoisted to the top of their scopes (over variables) with their assignments. Prior to ES6, variables were declared with var and they were always hoisted to the top of their lexical scopes. However, let and const are block scoped, meaning they are hoisted only as high as their block in the scope. For example, if a variable is declared with let or const inside of an if statement, it will only be hoisted to the top of the if statement.
 * instantiation patterns
 * truthy and falsy
+Truthy and falsy are states that variables can be in. For a variable to be falsy, it must be equal to an empty string, false, 0, null, NaN, or undefined. If a variable is declared and equals something other than those 6 values, it will be considered truthy.
 * type coercion
 * objects
 * prototypes
 * this
+This is a keyword that refers to the current object being worked on. To determine what this refers to, we look to the left of the dot at call time. If there is nothing to the left of the dot, this refers to the global object.
 * bind / currying
 * Best practices
 * Short-circuiting
@@ -23,8 +25,11 @@ Hoisting is when variables or functions are raised to the top of their lexical s
 * Namespacing
 * ES6
 * let vs const vs var
+Let, const, and var are 3 ways to declare variables. Var is the syntax for pre-ES6 javascript. All variables are declared with var when not using ES6. Var is always globally hoisted within its function scope. In ES6, let and const replace var. Let can be re-assigned, whereas const cannot. Let and const are block-scoped within their function scope.
 * arrow functions
+Arrow functions are ES6 syntactic sugar for function expressions. They are essentially shorter ways to write functions. However, unlike normally written functions, this is lexically scoped inside of arrow functions rather than globally scoped.
 * promises
+
 * generators
 * iterators
 * for-of vs. for-in loop
