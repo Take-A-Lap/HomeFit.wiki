@@ -98,8 +98,7 @@
 * normalization
  the process of reducing the duplication of the data. It is using join tables instead of replicating data
 * denormalization
-  we decide that we’re okay with some redundancy and some extra effort to update the database in order to get the 
- efficiency advantages of fewer joins.
+  we decide that we’re okay with some redundancy and some extra effort to update the database in order to get the efficiency advantages of fewer joins.
 
 * Basic select statements
  Simple DB query that gets an item FROM the specified table
@@ -158,8 +157,8 @@
 * what does "cascading" mean? cascading means that styles can fall or cascade from one style sheet to another, allowing multiple sheets to be used on the same HTML document
 * how do you organize your stylesheets, and why? ideally, you want to organize it for the best readability. Generally organized from top to bottom. Frameworks are also really handy for providing a well-understood structure.
 * selectors define the elements to apply the CSS rules to.
-* native JS selectors
-* jQuery selectors
+* native JS selectors are methods that allow for selecting different elements such as document.querySelector()
+* jQuery selectors 
 * computing specificity
 * pseudo-classes
 * box model
