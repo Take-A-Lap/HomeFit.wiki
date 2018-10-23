@@ -2,7 +2,9 @@
 * pros and cons of JavaScript vs. other languages 
 * event loop:
 The event loop is a construct that issues events or messages in a program. The event loop makes a request to external or internal provider that will delay the event until the event handler is called to fulfill the request. The event loop is a program's highest level of control.
-* scope / closures
+* scope / closures:
+Scope is the current execution context of code. Values and functions declared inside of the scope are all executed when that specific block of code is invoked. Hoisting within scope can affect how the code runs. Scope can be global or limited to functions or even blocks inside of functions.
+Closure is the ability for functions to access variables outside of their scope.
 * loops:
 Loops are functions that iterate through collections.
 * hoisting:
