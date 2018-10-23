@@ -162,8 +162,8 @@
 * box model is a model for describing the layout of HTML and CSS. usually including the margin than the border, then the padding than the content
 * how does CSS help to make a responsive web app? CSS can be used to make adjustments based on a percentage scale which can help keep ratios when the screen size changes
 * CSS libraries animate.css, font awesome, ionic, hover.css, normalize.css,  
-* Bootstrap
-* Material-UI
+* Bootstrap is a CSS framework that is used fairly widespread for the fact that Bootstrap is mobile first in design which allows for really clean resizing and mobile-friendly UI
+* Material-UI uses JSS which is basically CSS written in javascript. It was also created with React in mind.
 * Normalize.css and ResetCSS
 * ## Tools and Frameworks
 * ### Server
