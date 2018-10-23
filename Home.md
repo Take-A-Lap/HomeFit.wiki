@@ -54,28 +54,61 @@
 * Asynchronous ReST
 * ## Databases
 * What does "ACID compliant" mean?
+ 1. Atomicity - Each command/query is a unique unit
+ 2. Consistency - Transactions happen in full
+ 3. Isolation - Each transaction is seperate
+ 4. Durable - Database will persist in the failure of a transaction
 * Database transactions
+ A unit of work performed within a database management system
 * Migrations
+  Data migration is the process of making a copy of data and moving it from one device or system to another, preferably 
+ without disrupting or disabling active business processing. After data is transferred, processing uses the new device or 
+ system.
 * ORMs
+  Rather than be oriented in tables with schema formatting, data can be related as objects with similar properties.  
+ MongoDB is an effective ORM
 * SQL databases
-* Popular SQL databases and their differences
+  SQL (Structured Query Language) is a standardized programming language used for managing relational databases and 
+ performing various operations on the data in them.
 
-* mySQL
+*** Popular SQL databases and their differences**
 * PostgreSQL
+  PostgreSQL uses tables, constraints, triggers, roles, stored procedures and views as the core components that you work 
+ with. A table consists of rows, and each row contains a same set of columns. PostgreSQL uses primary keys to uniquely 
+ identify each row (a.k.a. record) in a table, and foreign keys to assure the referential integrity between two related 
+ tables.
+* mySQL
+  MySQL is an open-source relational database management system (RDBMS). Just like PostgreSQL, and all other relational 
+ databases for that matter, MySQL uses tables as a core component and has more-less the same feature set as PostgreSQL.
 * Oracle
+  The best performing DBMS.
+  Oracle’s revolutionary cloud database is self-driving, self-securing, self-repairing, and designed to eliminate error- 
+ prone manual data management. 
 * SQLite
+ A DBMS that is embedded in the end program.  Extremely light
+
 * what is a "relational" database
-
+ a database structured to recognize relations among stored items of information
 * what's a B-Tree, and why does it matter for a database?
-
+  a self-balancing tree data structure that maintains sorted data and allows searches, sequential access, insertions, and 
+ deletions in logarithmic time.
+ * keeps keys in sorted order for sequential traversing
+ * uses a hierarchical index to minimize the number of disk reads
+ * uses partially full blocks to speed insertions and deletions
+ * keeps the index balanced with a recursive algorithm
 * Primary key vs foreign key
+ Primary Key - a key in a relational database that is unique for each record. 
+ Foreign Key - defined in a second table, but it refers to the primary key or a unique key in the first table.
 
-* Schema design
-
+*** Schema design**
 * normalization
+ the process of reducing the duplication of the data. It is using join tables instead of replicating data
 * denormalization
-* Basic select statements
+  we decide that we’re okay with some redundancy and some extra effort to update the database in order to get the 
+ efficiency advantages of fewer joins.
 
+* Basic select statements
+ Simple DB query that gets an item FROM the specified table
 * Joins
 
 * Sub-selects
