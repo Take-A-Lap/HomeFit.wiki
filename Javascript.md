@@ -9,7 +9,10 @@ Closure is the ability for functions to access variables outside of their scope.
 Loops are functions that iterate through collections.
 * hoisting:
 Hoisting is when variables or functions are raised to the top of their lexical scopes. Variables are hoisted without their assignments, meaning they will be undefined. Functions expressions are treated the same way as they are variables assigned to functions. However, function declarations are hoisted to the top of their scopes (over variables) with their assignments. Prior to ES6, variables were declared with var and they were always hoisted to the top of their lexical scopes. However, let and const are block scoped, meaning they are hoisted only as high as their block in the scope. For example, if a variable is declared with let or const inside of an if statement, it will only be hoisted to the top of the if statement.
-* instantiation patterns
+* instantiation patterns:
+Javascript has 4 instantiation patterns to create objects: Functional, Functional-shared, Prototypal, and Pseudoclassical.
+Functional: Create a function and then create an empty object inside to attach methods and properties. All of the properties are private, however, if a new instance of the object is created, it will share all of the properties and methods of the parent object. The two objects will then be pointing to separate references.
+Functional-Shared: Methods are created and attached to the parent object outside of the parent object. When a new instance is created, the new instance will share all of the created methods. However, if anything is modified after the fact, then the objects will still have different references and the changes will not affect separate instances.
 * truthy and falsy:
 Truthy and falsy are states that variables can be in. For a variable to be falsy, it must be equal to an empty string, false, 0, null, NaN, or undefined. If a variable is declared and equals something other than those 6 values, it will be considered truthy.
 * type coercion:
