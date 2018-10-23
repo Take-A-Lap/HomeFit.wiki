@@ -158,8 +158,8 @@
 * interpolation is often used to take a template and interpret it into HTML for the browser
 * control flow is the order in which a computer executes statements, this is typically done for the first line to the last line.
 * how is HTML rendered by the browser? the browser will create a dom tree as well as a CSS tree and combine those into what is known as the render tree or renderer. the renderer knows where to put its children and how they need to look based on the information of the two trees used to create it.
-* what is "reflow"?
-* accessibility
+* what is "reflow"? is the web browser process for recalculating the geometry and placement of the elements on the page
+* accessibility is often referring to either the interface options that allow those who may not be able to interface with the application normally ie a text-speech reader for those who have impaired vision
 * ### CSS
 * what does "cascading" mean?
 * how do you organize your stylesheets, and why?
