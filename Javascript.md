@@ -14,7 +14,7 @@ Javascript has 4 instantiation patterns to create objects: Functional, Functiona
 Functional: Create a function and then create an empty object inside to attach methods and properties. All of the properties are private, however, if a new instance of the object is created, it will share all of the properties and methods of the parent object. The two objects will then be pointing to separate references.
 Functional-Shared: Methods are created and attached to the parent object outside of the parent object. When a new instance is created, the new instance will share all of the created methods. However, if anything is modified after the fact, then the objects will still have different references and the changes will not affect separate instances.
 Prototypal: Methods are attached an object's prototype using Object.create(). All methods are available to all instances from the prototype without creating duplicates. However, the instance must be created and returned in a constructor function.
-Pseudoclassical:
+Pseudoclassical: Uses the prototype chain to create new methods on an object. It does not use the Object.create() method, rather it uses javascript's native new keyword to create a new instance. It is the most optimized of all instantiation patterns, but may also be slightly more complex.
 * truthy and falsy:
 Truthy and falsy are states that variables can be in. For a variable to be falsy, it must be equal to an empty string, false, 0, null, NaN, or undefined. If a variable is declared and equals something other than those 6 values, it will be considered truthy.
 * type coercion:
