@@ -1,6 +1,7 @@
 # Welcome to the HomeFit wiki!
 * ## JavaScript
 * pros and cons of JavaScript
+blah blah blah
 * vs. other languages
 * event loop
 * scope / closures
