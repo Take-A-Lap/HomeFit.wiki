@@ -157,7 +157,7 @@
 * popular JS template engines: mustache, underscore, EJS, handlebar.js, jade templating
 * interpolation is often used to take a template and interpret it into HTML for the browser
 * control flow is the order in which a computer executes statements, this is typically done for the first line to the last line.
-* how is HTML rendered by the browser?
+* how is HTML rendered by the browser? the browser will create a dom tree as well as a CSS tree and combine those into what is known as the render tree or renderer. the renderer knows where to put its children and how they need to look based on the information of the two trees used to create it.
 * what is "reflow"?
 * accessibility
 * ### CSS
