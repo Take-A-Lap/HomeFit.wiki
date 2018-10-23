@@ -12,7 +12,8 @@ Hoisting is when variables or functions are raised to the top of their lexical s
 * instantiation patterns
 * truthy and falsy:
 Truthy and falsy are states that variables can be in. For a variable to be falsy, it must be equal to an empty string, false, 0, null, NaN, or undefined. If a variable is declared and equals something other than those 6 values, it will be considered truthy.
-* type coercion
+* type coercion:
+Type coercion refers to the use of the '==' and '===' operators (or '!=' and '!=='). '==' refers to loose equality. When loose equality is used, javascript can interpret different data types. For example, the number 2 loosely equals a string of the number 2. Despite being different data types, javascript reads both as 2. However, when strict equality (===) is used, it will not look past the data types. So the number 2 and a string of the number 2 will not be equal.
 * objects
 * prototypes
 * this:
