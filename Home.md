@@ -168,9 +168,9 @@
 * ## Tools and Frameworks
 * ### Server
 * Node
-* what is a server?
-* what is Node?
-* Streams
+* what is a server? a server is a computer that handles requests sent from the client. A server is also the code and logic written for an application that usually runs on the previously stated server.
+* what is Node? a javascript runtime environment. both the browser and node run on the v8 javascript runtime engine. it will also break down the javascript into machine code to allow for faster runtime
+* Streams are collections of data that might not be available all at once and do not take up a specific amount of space.
 * How does Node compare to other server-side technologies
 * why Node is useful, why it might suck
 * Useful packages
