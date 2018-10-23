@@ -171,15 +171,14 @@
 * what is a server? a server is a computer that handles requests sent from the client. A server is also the code and logic written for an application that usually runs on the previously stated server.
 * what is Node? a javascript runtime environment. both the browser and node run on the v8 javascript runtime engine. it will also break down the javascript into machine code to allow for faster runtime
 * Streams are collections of data that might not be available all at once and do not take up a specific amount of space.
-* How does Node compare to other server-side technologies
-* why Node is useful, why it might suck
-* Useful packages
-* Node-inspector
-* Nodemon
-* Express
-* vs. HAPI, Koa, and others
-* Middleware
-* Router
+* How does Node compare to other server-side technologies? there are many arguments for and against node, there are some developers who still have a strong fondness for PHP, but Node has a growing code base and showing to be a good hot ticket item right now.
+* why Node is useful, why it might suck. Node is useful for many reasons, but one of them is the interaction with JSON being more streamlined. It can be more verbose than other serverside options such as PHP and Hack
+* Useful packages ask-sdk, actions-on-google, pg-promise, express, body-parser, hapi, nodemon, jest, chai, mocha
+* Node-inspector is a debugger interface for node.js that uses blink developer tools.
+* Nodemon is a development tool that allows you to run your server language and make changes to it that automatically update without having to flip the server off/on
+* Express vs. HAPI, Koa, and others. Koa fully embraces ES6, but is somewhat unstable and heavily being developed. hapi is designed with configuration over code, and is designed with bigger applications in mind, but with that, it can be a bit much for smaller applications. Express has the largest community backing it, but there can be some issues with somethings that have to be done manually that are handled in the other two such as errors.
+* Middleware is the part of your software that links the client to the backends logic just before your route handlers
+* Router the part of the back that handles the endpoints and responds with the appropriate response
 * ### Client
 * jQuery
 * D3
