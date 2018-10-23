@@ -32,7 +32,8 @@ This is a keyword that refers to the current object being worked on. To determin
 Variables in for loops must be declared with var or let as they have to be changeable to iterate through a collection. Variables declared within a for-loop are scoped to that loop and cannot be accessed again, once the loop ends. However, loops can access variables declared outside of their scope and those variables can still be accessed after the loop finishes.
 * Recursion call stacks
 * Namespacing
-* ES6
+* ES6:
+ES6 is the 2015 version of Javascript that brought major changes. It was designed to make javascript more closely resemble other more object-oriented languages. It brought arrow functions, classes to pseudoclassical instantiation, let/const, native functions and native promises.
 * let vs const vs var:
 Let, const, and var are 3 ways to declare variables. Var is the syntax for pre-ES6 javascript. All variables are declared with var when not using ES6. Var is always globally hoisted within its function scope. In ES6, let and const replace var. Let can be re-assigned, whereas const cannot. Let and const are block-scoped within their function scope.
 * arrow functions:
