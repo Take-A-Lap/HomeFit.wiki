@@ -158,12 +158,12 @@
 * how do you organize your stylesheets, and why? ideally, you want to organize it for the best readability. Generally organized from top to bottom. Frameworks are also really handy for providing a well-understood structure.
 * selectors define the elements to apply the CSS rules to.
 * native JS selectors are methods that allow for selecting different elements such as document.querySelector()
-* jQuery selectors 
-* computing specificity
-* pseudo-classes
-* box model
-* how does CSS help to make a responsive web app?
-* CSS libraries
+* jQuery selectors are selectors from the jQuery library. They allow for easier access to the different elements of the dom and allow for manipulation from a javascript file or script tag
+* computing specificity. the four main pillars inline styles, IDs, classes, attributes, and elements. the latest specificity tends to override the others.
+* pseudo-classes is a keyword added to the end of a selector and prompted by a ":" symbol.
+* box model is a model for describing the layout of HTML and CSS. usually including the margin than the border, then the padding than the content
+* how does CSS help to make a responsive web app? CSS can be used to make adjustments based on a percentage scale which can help keep ratios when the screen size changes
+* CSS libraries animate.css, font awesome, ionic, hover.css, normalize.css,  
 * Bootstrap
 * Material-UI
 * Normalize.css and ResetCSS
