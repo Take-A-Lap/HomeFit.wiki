@@ -149,14 +149,14 @@
 * ### Automation
 * Grunt / Gulp
 * ### HTML
-* semantic markup
-* Responsive & Adaptive design
-* block vs inline
-* Client-side vs. server-side rendering
-* templating
-* popular JS template engines
-* interpolation
-* control flow
+* semantic markup is in reference to how HTML tags work. Each tag does a specific task to the contents within it whether it is an h1 tag or a p tag.
+* Responsive & Adaptive design: responsive design provides an optimal viewing experience by resizing to maintain the same experience regardless of screen size. adaptive design is where instead of one layout that changes there are multiple layouts that are each designed for different devices and sizes.
+* block vs inline: a block element always starts on a new line and takes up the full-width available whereas inline does not take up a new line and only take ups as much space as needed
+* Client-side vs. server-side rendering. Client-side rendering is where you handle a good portion of the logic of your site in the client whereas server-side rendering is where nearly all if not all the logic is handled in the server. There are pros and cons to both and the choice to use either is highly dependent on what your application is attempting to offer and achieve.
+* templating is often good for quickly setting up some scaffolding in a short amount of time which can be good for rapid prototyping.
+* popular JS template engines: mustache, underscore, EJS, handlebar.js, jade templating
+* interpolation is often used to take a template and interpret it into HTML for the browser
+* control flow is the order in which a computer executes statements, this is typically done for the first line to the last line.
 * how is HTML rendered by the browser?
 * what is "reflow"?
 * accessibility
