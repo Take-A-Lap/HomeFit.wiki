@@ -61,8 +61,8 @@
 * Database transactions
  A unit of work performed within a database management system
 * Migrations
-  Data migration is the process of making a copy of data and moving it from one device or system to another, preferably 
- without disrupting or disabling active business processing. After data is transferred, processing uses the new device or 
+  Data migration is the process of making a copy of data and moving it from one device or system to another, preferably without disrupting
+ or disabling active business processing. After data is transferred, processing uses the new device or 
  system.
 * ORMs
   Rather than be oriented in tables with schema formatting, data can be related as objects with similar properties.  
@@ -161,7 +161,7 @@
 * what is "reflow"? is the web browser process for recalculating the geometry and placement of the elements on the page
 * accessibility is often referring to either the interface options that allow those who may not be able to interface with the application normally ie a text-speech reader for those who have impaired vision
 * ### CSS
-* what does "cascading" mean?
+* what does "cascading" mean? cascading means that styles can fall or cascade from one style sheet to another, allowing multiple sheets to be used on the same HTML document
 * how do you organize your stylesheets, and why?
 * selectors
 * native JS selectors
