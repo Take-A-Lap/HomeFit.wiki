@@ -69,5 +69,5 @@ Transpiling is the act of converting code written in one programming language to
 Number is a method, introduced in ES6, that converts strings of numbers to their number equivalent. It simplifies and replaces the parseInt method.
 * Array
 * Object (especially Object.assign):
-Object can be used to call specific methods for working with objects such as Object.keys or Object.values to retrieve all of an object's keys or values, respectively, and collect them in an array. Object.assign can be used to copy all key-value pairs from input objects and collected into and returned in a new target object.
+Object can be used to call specific methods for working with objects such as Object.keys or Object.values to retrieve all of an object's keys or values, respectively, and collect them in an array. Object.assign can be used to copy all key-value pairs from input objects and collected into and returned in a new target object. Other Object methods include Object.hasOwnProperty, Object.create, and Object.prototype. A full list can be found on MDN.
 * Strings and Unicode
