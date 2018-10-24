@@ -27,7 +27,8 @@ Objects are complex data types that use copy by reference. They are essentially 
 A prototype is a javascript object that provides properties and methods that can be accessed by sub-classes and new instantiations of that object.
 * this:
 This is a keyword that refers to the current object being worked on. To determine what this refers to, we look to the left of the dot at call time. If there is nothing to the left of the dot, this refers to the global object.
-* bind / currying
+* bind / currying:
+Bind and currying are 2 ways to tie functions to a value. With bind, functions are tied to this at call time. Currying is the practice of binding certain arguments at the first function invocation so that they are static to all invocations allowing for others to be dynamic.
 * Best practices
 * Short-circuiting
 * Switch / case: 
