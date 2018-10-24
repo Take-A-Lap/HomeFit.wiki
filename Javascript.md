@@ -44,7 +44,8 @@ Promises are objects that return other objects to resolve or reject asynchronous
 * generators
 * iterators
 * for-of vs. for-in loop
-* classes
+* classes:
+Classes in JS, introduced in ES6, are nothing more than syntactic sugar to make pseudoclassical instantiation more closely resemble object classes from object-oriented languages such as Java. However, unlike in object-oriented languages, ES6 classes are just pseudoclassical instantiation patterns. 
 * destructuring
 * string interpolation
 * modules
