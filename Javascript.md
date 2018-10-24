@@ -58,7 +58,8 @@ Transpiling is the act of converting code written in one programming language to
 * Reflections
 * Augmented methods
 * Math
-* Number
+* Number:
+Number is a method, introduced in ES6, that converts strings of numbers to their number equivalent. It simplifies and replaces the parseInt method.
 * Array
 * Object (especially Object.assign)
 * Strings and Unicode
