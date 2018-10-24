@@ -70,7 +70,8 @@ Transpiling is the act of converting code written in one programming language to
 Set will add or update a property on the Map object.
 * Proxies:
 Proxies are objects used to demonstrate custom behaviors for operations in JS.
-* Reflections
+* Reflections:
+Reflections are inspections and modifications of code at runtime. Examples of this can be checking the typeof a value or binding a function to an object.
 * Augmented methods:
 Augmented Methods are objects that can use methods to manipulate data types. These can either be native methods are user created methods attached to the object with the prototype keyword.
 * Math:
