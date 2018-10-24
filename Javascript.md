@@ -28,7 +28,8 @@ This is a keyword that refers to the current object being worked on. To determin
 * Best practices
 * Short-circuiting
 * Switch / case
-* Ternary operator
+* Ternary operator:
+The ternary operator can be used when 2 outcomes are predicated on an input condition. The condition will be input, followed by a question mark and 2 outcomes separated by a colon. For example, if a = 1 ? b : c. This is essentially saying if a = 1 then b will resolve, if not, c will resolve.
 * Variables in for loops:
 Variables in for loops must be declared with var or let as they have to be changeable to iterate through a collection. Variables declared within a for-loop are scoped to that loop and cannot be accessed again, once the loop ends. However, loops can access variables declared outside of their scope and those variables can still be accessed after the loop finishes.
 * Recursion call stacks
