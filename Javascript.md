@@ -30,7 +30,8 @@ This is a keyword that refers to the current object being worked on. To determin
 * bind / currying
 * Best practices
 * Short-circuiting
-* Switch / case
+* Switch / case: 
+A switch statement is another way to write if/else statements. With a switch statement, a condition is passed in and then tested against various cases that each have their own condition. If a case matches then it will resolve based on that condition. If no case matches, the switch statement will refer to its default condition.
 * Ternary operator:
 The ternary operator can be used when 2 outcomes are predicated on an input condition. The condition will be input, followed by a question mark and 2 outcomes separated by a colon. For example, if a = 1 ? b : c. This is essentially saying if a = 1 then b will resolve, if not, c will resolve.
 * Variables in for loops:
