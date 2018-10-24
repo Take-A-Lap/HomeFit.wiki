@@ -49,7 +49,8 @@ Arrow functions are ES6 syntactic sugar for function expressions. They are essen
 * promises:
 Promises are objects that return other objects to resolve or reject asynchronous function calls. Promises can be used to replace callbacks and avoid callback hell.
 * generators
-* iterators
+* iterators:
+Iterators create a sequence to look through a collection to determine a return value.
 * for-of vs. for-in loop
 * classes:
 Classes in JS, introduced in ES6, are nothing more than syntactic sugar to make pseudoclassical instantiation more closely resemble object classes from object-oriented languages such as Java. However, unlike in object-oriented languages, ES6 classes are just pseudoclassical instantiation patterns. 
