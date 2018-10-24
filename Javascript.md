@@ -52,7 +52,8 @@ Promises are objects that return other objects to resolve or reject asynchronous
 * classes:
 Classes in JS, introduced in ES6, are nothing more than syntactic sugar to make pseudoclassical instantiation more closely resemble object classes from object-oriented languages such as Java. However, unlike in object-oriented languages, ES6 classes are just pseudoclassical instantiation patterns. 
 * destructuring
-* string interpolation
+* string interpolation:
+String interpolation is that act of modifying a string by adding dynamic variables. In Javascript this can be done in 2 ways. First, you can use normal single or double quotes and block off static sections of the string and use + signs to add in variables in between the static parts. Second, you can use back ticks to make the strings dynamic. Then you would add a $ in front of curly braces. This will allow you to add dynamic variables inside the curly braces.
 * modules
 * transpiling:
 Transpiling is the act of converting code written in one programming language to another. This is commonly seen when working with front-end libraries and frameworks such as React and Angular 2+. React uses jsx which needs to transpile its code to plain javascript to run in the browser. Angular 2+ uses typescript, which also must be converted to javascript. Additionally, when ES6 released in 2015, many browsers were unable to natively run it and so the code had to be transpiled into ES5.
