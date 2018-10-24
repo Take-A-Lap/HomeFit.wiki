@@ -66,7 +66,8 @@ Modules are pieces of code that can be added or removed to programs to add funct
 * transpiling:
 Transpiling is the act of converting code written in one programming language to another. This is commonly seen when working with front-end libraries and frameworks such as React and Angular 2+. React uses jsx which needs to transpile its code to plain javascript to run in the browser. Angular 2+ uses typescript, which also must be converted to javascript. Additionally, when ES6 released in 2015, many browsers were unable to natively run it and so the code had to be transpiled into ES5.
 * Lesser-known
-* Maps / Sets
+* Maps / Sets:
+Set will add or update a property on the Map object.
 * Proxies:
 Proxies are objects used to demonstrate custom behaviors for operations in JS.
 * Reflections
