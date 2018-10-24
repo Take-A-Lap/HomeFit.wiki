@@ -1,5 +1,7 @@
 * ## JavaScript
-* pros and cons of JavaScript vs. other languages 
+* pros and cons of JavaScript vs. other languages
+Javascript Pros: dynamic, functional language, optimized for web development (especially chrome), compiled at run-time, can work with other languages, more of a general-purpose language (Node/Express for servers, React, Angular, other frameworks for front-end)
+Javascript Cons: no true classes, requires transpiling with certain front-end frameworks, not strongly typed,
 * event loop:
 The event loop is a construct that issues events or messages in a program. The event loop makes a request to external or internal provider that will delay the event until the event handler is called to fulfill the request. The event loop is a program's highest level of control.
 * scope / closures:
