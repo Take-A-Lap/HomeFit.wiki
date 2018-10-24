@@ -52,7 +52,8 @@ Promises are objects that return other objects to resolve or reject asynchronous
 Generators are iterative functions that look through and create generation objects until the yield keyword is invoked.
 * iterators:
 Iterators create a sequence to look through a collection to determine a return value.
-* for-of vs. for-in loop
+* for-of vs. for-in loop:
+For-of loops iterate over iterable objects, whereas, for-in loops iterate through a collection's (or string's) properties.
 * classes:
 Classes in JS, introduced in ES6, are nothing more than syntactic sugar to make pseudoclassical instantiation more closely resemble object classes from object-oriented languages such as Java. However, unlike in object-oriented languages, ES6 classes are just pseudoclassical instantiation patterns. 
 * destructuring:
