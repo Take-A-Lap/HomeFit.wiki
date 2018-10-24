@@ -70,11 +70,13 @@ Transpiling is the act of converting code written in one programming language to
 Proxies are objects used to demonstrate custom behaviors for operations in JS.
 * Reflections
 * Augmented methods
-* Math
+* Math:
+The Math object contains math related properties and methods such as Math.random(), Math.floor(), Math.ceil(), and Math.sqrt(). They are used to compute mathematical equations and cannot be instantiated. For a complete list, refer to MDN.
 * Number:
 Number is a method, introduced in ES6, that converts strings of numbers to their number equivalent. It simplifies and replaces the parseInt method.
 * Array:
 Array is a method in javascript for working with arrays. One common method is Array.isArray() which will check a value's data type to determine if it is an array or not. Another is Array.length to check an array's length. Additionally, there are more methods that exist with Array.prototype. For a complete list, refer to MDN.
 * Object (especially Object.assign):
 Object can be used to call specific methods for working with objects such as Object.keys or Object.values to retrieve all of an object's keys or values, respectively, and collect them in an array. Object.assign can be used to copy all key-value pairs from input objects and collected into and returned in a new target object. Other Object methods include Object.hasOwnProperty, Object.create, and Object.prototype. A full list can be found on MDN.
-* Strings and Unicode
+* Strings and Unicode:
+The String object is a wrapper for strings. You can create methods for strings and attach it to the String object using prototype. Unicode is an encoding technique for sending data. Characters have a specific unicode format. For example, utf-8 encoding is common for http requests.
