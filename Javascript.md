@@ -35,7 +35,8 @@ This is a keyword that refers to the current object being worked on. To determin
 The ternary operator can be used when 2 outcomes are predicated on an input condition. The condition will be input, followed by a question mark and 2 outcomes separated by a colon. For example, if a = 1 ? b : c. This is essentially saying if a = 1 then b will resolve, if not, c will resolve.
 * Variables in for loops:
 Variables in for loops must be declared with var or let as they have to be changeable to iterate through a collection. Variables declared within a for-loop are scoped to that loop and cannot be accessed again, once the loop ends. However, loops can access variables declared outside of their scope and those variables can still be accessed after the loop finishes.
-* Recursion call stacks
+* Recursion call stacks:
+Recursion call stacks are the processes which allow a recursive function to fire. Recursion call stacks have a set limit that will prevent the recursive call from falling into an infinite loop. When that number is reached and exceeded an error message will be thrown saying maximum call stack exceeded. This prevents the program and your system from crashing.
 * Namespacing
 * ES6:
 ES6 is the 2015 version of Javascript that brought major changes. It was designed to make javascript more closely resemble other more object-oriented languages. It brought arrow functions, classes to pseudoclassical instantiation, let/const, native functions and native promises.
