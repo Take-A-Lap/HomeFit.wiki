@@ -51,7 +51,8 @@ Promises are objects that return other objects to resolve or reject asynchronous
 * for-of vs. for-in loop
 * classes:
 Classes in JS, introduced in ES6, are nothing more than syntactic sugar to make pseudoclassical instantiation more closely resemble object classes from object-oriented languages such as Java. However, unlike in object-oriented languages, ES6 classes are just pseudoclassical instantiation patterns. 
-* destructuring
+* destructuring:
+Destructing allows for the assignment of specific values in an array or an object to be assigned to variables without the need for iterations.
 * string interpolation:
 String interpolation is that act of modifying a string by adding dynamic variables. In Javascript this can be done in 2 ways. First, you can use normal single or double quotes and block off static sections of the string and use + signs to add in variables in between the static parts. Second, you can use back ticks to make the strings dynamic. Then you would add a $ in front of curly braces. This will allow you to add dynamic variables inside the curly braces.
 * modules
