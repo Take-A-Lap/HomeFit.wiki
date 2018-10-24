@@ -29,7 +29,21 @@ A prototype is a javascript object that provides properties and methods that can
 This is a keyword that refers to the current object being worked on. To determine what this refers to, we look to the left of the dot at call time. If there is nothing to the left of the dot, this refers to the global object.
 * bind / currying:
 Bind and currying are 2 ways to tie functions to a value. With bind, functions are tied to this at call time. Currying is the practice of binding certain arguments at the first function invocation so that they are static to all invocations allowing for others to be dynamic.
-* Best practices
+* Best practices:
+Use strict equality, not loose equality.
+Use higher order functions unless you don't need to.
+Give clear, distinct, and identifiable variable names.
+Keep code consolidated, use separation of concerns.
+Use namespacing to differentiate similar values.
+Minimize time complexity when possible.
+Google is your friend.
+Use a linter.
+Minimize global usage.
+Don't omit curly braces or semicolons.
+Declare variables outside of a loop.
+Pseudocode everything. Don't even start to write code until you've pseudocoded the problem.
+Minimize using the new keyword, unless you creating a new instance of a prototype.
+Learn how to use the debugger and then use it.
 * Short-circuiting:
 Short-circuiting is a technique for speeding up javascript processes. For example, if you are iterating through a collection to see if every value is true, we can actually check for falsehood instead. We only to check as far as the first false value. When it is found the function is ended. We have short-circuited our function and increased our efficiency.
 * Switch / case: 
