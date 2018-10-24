@@ -30,7 +30,8 @@ This is a keyword that refers to the current object being worked on. To determin
 * bind / currying:
 Bind and currying are 2 ways to tie functions to a value. With bind, functions are tied to this at call time. Currying is the practice of binding certain arguments at the first function invocation so that they are static to all invocations allowing for others to be dynamic.
 * Best practices
-* Short-circuiting
+* Short-circuiting:
+Short-circuiting is a technique for speeding up javascript processes. For example, if you are iterating through a collection to see if every value is true, we can actually check for falsehood instead. We only to check as far as the first false value. When it is found the function is ended. We have short-circuited our function and increased our efficiency.
 * Switch / case: 
 A switch statement is another way to write if/else statements. With a switch statement, a condition is passed in and then tested against various cases that each have their own condition. If a case matches then it will resolve based on that condition. If no case matches, the switch statement will refer to its default condition.
 * Ternary operator:
