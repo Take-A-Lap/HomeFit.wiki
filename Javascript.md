@@ -68,7 +68,8 @@ Proxies are objects used to demonstrate custom behaviors for operations in JS.
 * Math
 * Number:
 Number is a method, introduced in ES6, that converts strings of numbers to their number equivalent. It simplifies and replaces the parseInt method.
-* Array
+* Array:
+Array is a method in javascript for working with arrays. One common method is Array.isArray() which will check a value's data type to determine if it is an array or not. Another is Array.length to check an array's length. Additionally, there are more methods that exist with Array.prototype. For a complete list, refer to MDN.
 * Object (especially Object.assign):
 Object can be used to call specific methods for working with objects such as Object.keys or Object.values to retrieve all of an object's keys or values, respectively, and collect them in an array. Object.assign can be used to copy all key-value pairs from input objects and collected into and returned in a new target object. Other Object methods include Object.hasOwnProperty, Object.create, and Object.prototype. A full list can be found on MDN.
 * Strings and Unicode
