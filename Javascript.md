@@ -48,7 +48,8 @@ Let, const, and var are 3 ways to declare variables. Var is the syntax for pre-E
 Arrow functions are ES6 syntactic sugar for function expressions. They are essentially shorter ways to write functions. However, unlike normally written functions, this is lexically scoped inside of arrow functions rather than globally scoped.
 * promises:
 Promises are objects that return other objects to resolve or reject asynchronous function calls. Promises can be used to replace callbacks and avoid callback hell.
-* generators
+* generators:
+Generators are iterative functions that look through and create generation objects until the yield keyword is invoked.
 * iterators:
 Iterators create a sequence to look through a collection to determine a return value.
 * for-of vs. for-in loop
