@@ -21,7 +21,8 @@ Truthy and falsy are states that variables can be in. For a variable to be falsy
 Type coercion refers to the use of the '==' and '===' operators (or '!=' and '!=='). '==' refers to loose equality. When loose equality is used, javascript can interpret different data types. For example, the number 2 loosely equals a string of the number 2. Despite being different data types, javascript reads both as 2. However, when strict equality (===) is used, it will not look past the data types. So the number 2 and a string of the number 2 will not be equal.
 * objects:
 Objects are complex data types that use copy by reference. They are essentially containers to hold data types that can include other objects. No 2 objects can strictly equal each other as they are still different containers. An object is a collection inside of curly braces that stores data as a key-value pair. Arrays are object-like containers as well.
-* prototypes
+* prototypes:
+A prototype is a javascript object that provides properties and methods that can be accessed by sub-classes and new instantiations of that object.
 * this:
 This is a keyword that refers to the current object being worked on. To determine what this refers to, we look to the left of the dot at call time. If there is nothing to the left of the dot, this refers to the global object.
 * bind / currying
