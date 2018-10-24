@@ -40,7 +40,8 @@ The ternary operator can be used when 2 outcomes are predicated on an input cond
 Variables in for loops must be declared with var or let as they have to be changeable to iterate through a collection. Variables declared within a for-loop are scoped to that loop and cannot be accessed again, once the loop ends. However, loops can access variables declared outside of their scope and those variables can still be accessed after the loop finishes.
 * Recursion call stacks:
 Recursion call stacks are the processes which allow a recursive function to fire. Recursion call stacks have a set limit that will prevent the recursive call from falling into an infinite loop. When that number is reached and exceeded an error message will be thrown saying maximum call stack exceeded. This prevents the program and your system from crashing.
-* Namespacing
+* Namespacing:
+Namespacing is the act of creating a javascript object to hold specific values and functions in order to differentiate them from other values. For example, if you have 2 sets of data and both sets of data have ids that need referencing, it can become easy to confuse them. Any easy way to fix this would be to attach them to their own namespaced objects: ObjectOne.id, ObjectTwo,id. This helps greatly with separation of concerns.
 * ES6:
 ES6 is the 2015 version of Javascript that brought major changes. It was designed to make javascript more closely resemble other more object-oriented languages. It brought arrow functions, classes to pseudoclassical instantiation, let/const, native functions and native promises.
 * let vs const vs var:
