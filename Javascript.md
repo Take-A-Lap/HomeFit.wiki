@@ -69,7 +69,8 @@ Transpiling is the act of converting code written in one programming language to
 * Proxies:
 Proxies are objects used to demonstrate custom behaviors for operations in JS.
 * Reflections
-* Augmented methods
+* Augmented methods:
+Augmented Methods are objects that can use methods to manipulate data types. These can either be native methods are user created methods attached to the object with the prototype keyword.
 * Math:
 The Math object contains math related properties and methods such as Math.random(), Math.floor(), Math.ceil(), and Math.sqrt(). They are used to compute mathematical equations and cannot be instantiated. For a complete list, refer to MDN.
 * Number:
