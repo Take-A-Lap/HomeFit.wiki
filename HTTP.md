@@ -1,6 +1,8 @@
 * HTTP requests and responses
 
-`HTTP or hyper-text transfer protocol is an agreed upon format for transmitting data between devices predominantly used throughout the world wide web. This protocol determines how web servers and browsers should take in response to various commands.`
+ `HTTP or hyper-text transfer protocol is an agreed upon format for transmitting data between devices predominantly used 
+  throughout the world wide web. This protocol determines how web servers and browsers should take in response to various 
+  commands.`
 * HTTP headers
 An HTTP header is a component of the network packet sent by http requests from the client to the server to request specific resources from a web server. These headers are usually in the form of plain text. Types of HTTP requests include. Some information within a HTTP request header includes source IP address and port number, requested URI (data or web page), host (Destination website or web server), type of data the browser will accept in return (text, html, xml, json),  and user’s browser type (Mozilla, Chrome, IE) so that the Web server can send compatible data.
 * HTTP response codes
